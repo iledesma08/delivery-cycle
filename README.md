@@ -1,3 +1,5 @@
+> **Moved:** This skill now lives in [iledesma08/istack](https://github.com/iledesma08/istack/tree/main/skills/delivery-cycle). Install it with `npx skills add iledesma08/istack --skill delivery-cycle`.
+
 # delivery-cycle
 
 An agent skill that takes a pull request, issue, plan or idea from analysis to a reviewed change, and stops before committing so you can approve it.
